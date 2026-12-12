@@ -47,15 +47,15 @@ Fernando Borrás Rocher: conceptualización, software, validación. Raúl Reina 
 
 ## Autoría
 
-Fernando Borrás Rocher (Universidad Miguel Hernández de Elche), Raúl Reina Vaíllo (Universidad Miguel Hernández de Elche), Alba Roldán Romero (Universidad Miguel Hernández de Elche) y Charlotte Katrien Messiaen De Smet (Universidad Miguel Hernández de Elche).
+Fernando Borrás Rocher (Universidad Miguel Hernández de Elche), Raúl Reina Vaíllo (Universidad Miguel Hernández de Elche), Alba Roldán Romero (Universidad Miguel Hernández de Elche) y Charlotte Katrien Messiaen De Smet (Centro de Investigación del Deporte, Universidad Miguel Hernández de Elche).
 
 A partir de la Guía Docente 2026-2027 de la asignatura 1618 «Actividad Física y Deportes Adaptados» (Grado en Ciencias de la Actividad Física y del Deporte, UMH).
 
-ORCID: Fernando Borrás Rocher [0000-0002-5519-4573](https://orcid.org/0000-0002-5519-4573) · Raúl Reina Vaíllo [0000-0003-0279-7802](https://orcid.org/0000-0003-0279-7802) · Alba Roldán Romero [0000-0001-5232-5825](https://orcid.org/0000-0001-5232-5825)
+ORCID: Fernando Borrás Rocher [0000-0002-5519-4573](https://orcid.org/0000-0002-5519-4573) · Raúl Reina Vaíllo [0000-0003-0279-7802](https://orcid.org/0000-0003-0279-7802) · Alba Roldán Romero [0000-0001-5232-5825](https://orcid.org/0000-0001-5232-5825) · Charlotte Katrien Messiaen De Smet [0000-0002-6363-4145](https://orcid.org/0000-0002-6363-4145)
 
 ## Cómo citar
 
-Borrás Rocher, F., Reina Vaíllo, R., Roldán Romero, A. y Messiaen De Smet, C. K. (2026). *ParaDeportIA* (v1.0.0) [Software]. https://doi.org/10.5281/zenodo.25137838
+Borrás Rocher, F., Reina Vaíllo, R., Roldán Romero, A. y Messiaen De Smet, C. K. (2026). *ParaDeportIA* (v1.0.1) [Software]. https://doi.org/10.5281/zenodo.25137838
 
 ## Licencia
 
