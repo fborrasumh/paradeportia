@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Si usas este software, cítalo con estos metadatos."
+title: "ParaDeportIA"
+type: software
+authors:
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+  - family-names: "Reina Vaíllo"
+    given-names: "Raúl"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0003-0279-7802"
+  - family-names: "Roldán Romero"
+    given-names: "Alba"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0001-5232-5825"
+  - family-names: "Messiaen De Smet"
+    given-names: "Charlotte Katrien"
+    affiliation: "Universidad Miguel Hernández de Elche"
+doi: "10.5281/zenodo.25137838"
+version: "1.0.0"
+date-released: "2026-12-12"
+url: "https://fborrasumh.github.io/paradeportia/"
+repository-code: "https://github.com/fborrasumh/paradeportia"
+license: MIT

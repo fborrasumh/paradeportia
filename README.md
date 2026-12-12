@@ -1,5 +1,7 @@
 # ParaDeportIA
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25137838.svg)](https://doi.org/10.5281/zenodo.25137838)
+
 Aprende Actividad Física y Deportes Adaptados practicando. Aplicación web de un solo fichero.
 
 **Usar la app:** https://fborrasumh.github.io/paradeportia/
@@ -53,7 +55,7 @@ ORCID: Fernando Borrás Rocher [0000-0002-5519-4573](https://orcid.org/0000-0002
 
 ## Cómo citar
 
-Borrás Rocher, F., Reina Vaíllo, R., Roldán Romero, A. y Messiaen De Smet, C. K. (2026). *ParaDeportIA* (v1.0.0) [Software]. (DOI en trámite)
+Borrás Rocher, F., Reina Vaíllo, R., Roldán Romero, A. y Messiaen De Smet, C. K. (2026). *ParaDeportIA* (v1.0.0) [Software]. https://doi.org/10.5281/zenodo.25137838
 
 ## Licencia
 
